@@ -3,8 +3,8 @@
 ![Banner de Angel Capelli Dev](github-header-banner.png)
 
 <p align="left">
-    <a href="mailto:dev.capelliangel@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Angel-Capelli-Dev"/></a>
-    <a href="https://www.linkedin.com/in/angel-capelli-dev-front-end/" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Angel-Capelli-Dev"/></a>
+    <a href="mailto:dev.capelliangel@gmail.com" target="_blank" rel="noopener noreferrer"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Angel-Capelli-Dev"/></a>
+    <a href="https://www.linkedin.com/in/angel-capelli-dev-front-end/" target="_blank" rel="noopener noreferrer"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Angel-Capelli-Dev"/></a>
 </p>
 
 ## 👨🏻‍💻 Sobre Mi
