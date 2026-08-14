@@ -6,7 +6,7 @@
     <a href="https://www.linkedin.com/in/angel-capelli-dev-front-end/" target="_blank" rel="noopener noreferrer"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Angel-Capelli-Dev"/></a>
 </p>
 
-## 👨🏻‍💻 Sobre Mi
+## 👨🏻‍💻 Sobre Mí
 
 🚀 Front-End Developer enfocado en el desarrollo de aplicaciones web modernas, escalables, accesibles y responsivas, utilizando tecnologías como HTML, CSS, JavaScript, TypeScript y React.
 
